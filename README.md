@@ -1,5 +1,7 @@
 # SOC Log Analyzer (Python)
 
+[![CI](https://github.com/juanloiola/soc-log-analyzer-python/actions/workflows/ci.yml/badge.svg)](https://github.com/juanloiola/soc-log-analyzer-python/actions/workflows/ci.yml)
+
 > Projeto de estudo, defensivo, construído para praticar fundamentos de
 > Blue Team/SOC. Não é uma ferramenta profissional de detecção e os dados de
 > exemplo são fictícios.
