@@ -1,0 +1,13 @@
+# Log de autenticação de exemplo (dados fictícios para estudo)
+2026-12-29T08:02:11 user=maria ip=192.168.1.50 result=success
+2026-12-29T08:15:00 user=admin ip=203.0.113.10 result=failed
+2026-12-29T08:15:40 user=admin ip=203.0.113.10 result=failed
+2026-12-29T08:16:20 user=root ip=203.0.113.10 result=failed
+2026-12-29T08:17:05 user=admin ip=203.0.113.10 result=failed
+2026-12-29T08:18:31 user=juan ip=203.0.113.10 result=failed
+2026-12-29T08:19:12 user=admin ip=203.0.113.10 result=failed
+2026-12-29T08:20:47 user=suporte ip=203.0.113.10 result=failed
+2026-12-29T08:31:54 user=juan ip=192.168.1.23 result=failed
+2026-12-29T08:32:20 user=juan ip=192.168.1.23 result=success
+2026-12-29T09:05:03 user=maria ip=192.168.1.50 result=success
+linha fora do formato, deve ser ignorada
